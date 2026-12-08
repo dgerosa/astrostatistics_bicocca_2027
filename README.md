@@ -1,7 +1,7 @@
 # Astrostatistics and Machine Learning
 
 [Davide Gerosa](https://davidegerosa.com/)  - davide.gerosa@unimib.it  
-University of Milano-Bicocca, 2026.
+University of Milano-Bicocca, 2027.
 
 ## Aims
 
@@ -88,7 +88,7 @@ We will make heavy usage of the python programming language. If you need to refr
 - ["Effective Computation in Physics"](https://www.oreilly.com/library/view/effective-computation-in/9781491901564/), A. Scopatz, K. D. Huff, O'Reilly Media, 2015.
 - ["Python for non pythonians"](https://www.amazon.com/Python-non-Pythonians-Over-Programming-Languages/dp/888548686X), Rubera, Grossetti, 2019.
 
-## 2026 Class schedule
+## Class schedule
 
 The class covers 6 credits = 42 hours = 21 lectures of 2 hours each. Our schedule is as follows. [Here is a public calendar](https://calendar.google.com/calendar/embed?src=7b3eb78f345682c12c065855a0e49c6b21d2f1db72b244bf752dd534a47c6066%40group.calendar.google.com&ctz=Europe%2FRome) with the dates below, which you can import into your calendar software.
 
@@ -123,6 +123,7 @@ Exam guidelines are available [here](exams.md). Please read that carefully.
 ## Past editions
 
 - Current: [dgerosa.github.io/astrostatistics](https://dgerosa.github.io/astrostatistics)
+- 2025: [github.com/dgerosa/astrostatistics_bicocca_2025](https://github.com/dgerosa/astrostatistics_bicocca_2026)
 - 2025: [github.com/dgerosa/astrostatistics_bicocca_2025](https://github.com/dgerosa/astrostatistics_bicocca_2025)
 - 2024: [github.com/dgerosa/astrostatistics_bicocca_2024](https://github.com/dgerosa/astrostatistics_bicocca_2024)
 - 2023: [github.com/dgerosa/astrostatistics_bicocca_2023](https://github.com/dgerosa/astrostatistics_bicocca_2023)
